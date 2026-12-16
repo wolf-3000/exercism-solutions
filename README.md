@@ -21,4 +21,4 @@ Solutions are synced from my Exercism account using the Exercism GitHub Syncer.
 
 ## Exercism Profile
 
-[wolf3000 (@wolf300)](https://exercism.org/profiles/wolf300)
+[wolf3000 (@wolf300)]([https://exercism.org/profiles/wolf300])
